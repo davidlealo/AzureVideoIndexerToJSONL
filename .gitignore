@@ -1,0 +1,36 @@
+# Python-specific ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.env
+*.egg-info/
+.pip-egg-info/
+*.egg
+dist/
+build/
+
+# Google Colab-specific ignores
+*.ipynb_checkpoints/
+azure_indexer_artifacts/
+*.zip
+*.jsonl
+
+# macOS-specific ignores
+.DS_Store
+__MACOSX/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Miscellaneous
+*.log
+*.bak
+*.swp
+*~
