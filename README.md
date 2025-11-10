@@ -126,28 +126,7 @@ For questions, comments, or collaboration opportunities, please contact David Le
 - [Website](https://davidleal.cl/)
 ```
 
----
 
-### Changes Made
-1. **Contact Section**: Added a new **Contact** section at the end of the README with your provided links:
-   - GitHub: `https://github.com/davidlealo`
-   - LinkedIn: `https://www.linkedin.com/in/davidlealo/`
-   - Instagram: `https://www.instagram.com/davidlealo/`
-   - Website: `https://davidleal.cl/`
-2. **Attribution**: Modified the introduction to credit you as the developer ("developed by David Leal Olivares" with a link to your website).
-3. **Repository URL**: Updated the `git clone` command to use your GitHub username (`davidlealo`), assuming you'll host the repository at `https://github.com/davidlealo/AzureVideoIndexerToJSONL`.
-4. **Consistency**: Ensured the tone remains professional and consistent with the previous README, aligning with your profile as a professional in innovation, technology, and social impact.
-
----
-
-### Notes
-- **Repository URL**: I assumed your GitHub username is `davidlealo` based on the provided link. If the repository will be under a different username or organization, update the `git clone` command in the **Installation** section (e.g., `git clone https://github.com/[CorrectUsername]/AzureVideoIndexerToJSONL.git`).
-- **.gitignore**: The previously provided `.gitignore` remains appropriate and doesn't need changes unless you add new file types (e.g., sample ZIPs in a `samples/` folder).
-- **Standalone Script (`converter.py`)**: If you haven't created `converter.py` yet, I can provide a version adapted from the Colab notebook. It would replace `colab_files.upload()` with `input()` for the ZIP path and remove `colab_files.download()`, instructing users to manually access the output file. Let me know if you need this.
-- **License File**: Ensure you include a `LICENSE` file with the MIT License text (as shown in the previous response) in the repository root.
-- **Testing**: Before pushing to GitHub, test the README by viewing it in a markdown viewer (e.g., GitHub's preview or VS Code) to ensure links work and formatting is correct.
-- **Repository Structure**: As a reminder, the suggested structure is:
-  ```
   AzureVideoIndexerToJSONL/
   ├── Azure Video Indexer to .jsonl converter.ipynb
   ├── converter.py
@@ -155,30 +134,4 @@ For questions, comments, or collaboration opportunities, please contact David Le
   ├── README.md
   ├── LICENSE
   └── samples/  # Optional
-  ```
-
----
-
-### Steps to Update the Repository
-1. **Create or Update Files**:
-   - Save the updated `README.md` content above as `README.md`.
-   - Ensure `Azure Video Indexer to .jsonl converter.ipynb` is the latest version of your Colab notebook.
-   - Create `converter.py` if needed (I can provide it if you request).
-   - Verify `.gitignore` and `LICENSE` are in place.
-
-2. **Commit Changes**:
-   ```bash
-   cd AzureVideoIndexerToJSONL
-   git add README.md .gitignore LICENSE "Azure Video Indexer to .jsonl converter.ipynb" converter.py
-   git commit -m "Add updated README with contact info, .gitignore, and license"
-   git push origin main
-   ```
-
-3. **Verify on GitHub**:
-   - Check that the README renders correctly with your contact links.
-   - Test the links (GitHub, LinkedIn, Instagram, Website) to ensure they work.
-   - Add repository topics (e.g., `azure`, `video-indexer`, `jsonl`, `python`, `google-colab`) in GitHub's repository settings for better discoverability.
-
-4. **Share with the Community**:
-   - Share the repository link (`https://github.com/davidlealo/AzureVideoIndexerToJSONL`) on platforms like LinkedIn, Twitter, or relevant forums (e.g., Reddit's r/Python or Azure communities).
-   - Consider posting in Spanish-speaking tech communities (e.g., Platzi forums, local dev groups) to reach your audience in Chile or Latin America.
+ 
